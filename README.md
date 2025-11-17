@@ -1,8 +1,8 @@
-# 🥬 Food Waste Minimization System
+#  Food Waste Minimization System
 
 A smart food inventory management system that helps minimize food waste through intelligent expiry tracking, recipe recommendations, and automated notifications. Built with FastAPI backend and React frontend, featuring optimized algorithms for efficient food expiry management.
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Features](#features)
 - [Technology Stack](#technology-stack)
@@ -15,7 +15,7 @@ A smart food inventory management system that helps minimize food waste through 
 - [Features in Detail](#features-in-detail)
 - [Contributing](#contributing)
 
-## ✨ Features
+##  Features
 
 ### Core Features
 - **Smart Inventory Tracking**: Track food items with expiry dates, quantities, and categories
@@ -34,7 +34,7 @@ A smart food inventory management system that helps minimize food waste through 
 - **Category Cards**: Click category cards to view all items in that category
 - **Recipe Details**: Expandable recipe cards with full ingredient lists and instructions
 
-## 🛠 Technology Stack
+## Technology Stack
 
 ### Backend
 - **Framework**: FastAPI 0.109.0
@@ -52,7 +52,7 @@ A smart food inventory management system that helps minimize food waste through 
 - **Icons**: Material Icons (Google Fonts)
 - **Styling**: Custom CSS with CSS Variables
 
-## 🏗 Architecture
+##  Architecture
 
 ### System Architecture
 
@@ -158,7 +158,7 @@ A smart food inventory management system that helps minimize food waste through 
 4. **Services** (`src/services/`)
    - `api.js`: API client with Axios
 
-## 📦 Installation
+##  Installation
 
 ### Prerequisites
 - Python 3.13+ (or Python 3.9+)
@@ -223,7 +223,7 @@ A smart food inventory management system that helps minimize food waste through 
    npm install
    ```
 
-## 🚀 Running the Application
+##  Running the Application
 
 ### Start Backend Server
 
@@ -267,7 +267,7 @@ A smart food inventory management system that helps minimize food waste through 
 - **API Docs (Swagger)**: http://localhost:8000/docs
 - **API Docs (ReDoc)**: http://localhost:8000/redoc
 
-## 📚 API Documentation
+## API Documentation
 
 ### Base URL
 ```
@@ -373,7 +373,7 @@ curl -X POST http://localhost:8000/api/items \
   }'
 ```
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 Food-Waste-Minimization/
@@ -439,7 +439,7 @@ Food-Waste-Minimization/
 └── README.md                     # This file
 ```
 
-## 🧮 Algorithms & Data Structures
+##  Algorithms & Data Structures
 
 ### Min-Heap for Expiry Priority
 
@@ -590,7 +590,7 @@ Configure in `frontend/vite.config.js` or `.env` file:
 VITE_API_BASE=http://localhost:8000/api
 ```
 
-## 🧪 Testing
+##  Testing
 
 ### Backend Testing
 
@@ -608,7 +608,7 @@ npm run lint      # Lint code
 npm run build     # Build for production
 ```
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Backend Issues
 
@@ -672,7 +672,7 @@ CREATE INDEX idx_expiry_date ON items(expiry_date);
 - **Display Interval**: Every 5 minutes (to avoid spam)
 - **First Visit**: Always shown if items are expiring
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -686,24 +686,25 @@ CREATE INDEX idx_expiry_date ON items(expiry_date);
 - **Frontend**: Use ESLint configuration
 - **Commits**: Use descriptive commit messages
 
-## 📄 License
+##  License
 
 This project is open source and available under the MIT License.
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Material Icons by Google
 - FastAPI for the excellent web framework
 - React team for the amazing UI library
 - All contributors and users of this project
 
-## 📞 Support
+##  Support
 
 For issues, questions, or contributions, please open an issue on the GitHub repository.
 
 ---
 
-**Built with ❤️ to help minimize food waste and promote sustainable living**
+**Built with to help minimize food waste and promote sustainable living**
 
-#   F o o d - W a s t e - M i n i m i z a t i o n  
+#   F o o d - W a s t e - M i n i m i z a t i o n 
+ 
  
